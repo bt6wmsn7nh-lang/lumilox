@@ -1,0 +1,5 @@
+# Shipped JS is minified/obfuscated build output (readable source is
+# kept private), catalog/payload files are generated data, and
+# three.js is a vendored library: exclude from language stats.
+js/*.js linguist-generated=true
+games/*.js linguist-generated=true
