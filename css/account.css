@@ -1,0 +1,43 @@
+/* Lumiblox account page (v2.5.49). (c) Jeffery. */
+.acct-wrap{max-width:920px;margin:0 auto}
+.acct-card{background:#1c1c21;border:1px solid #2a2a30;border-radius:16px;padding:24px;margin:20px 0}
+.acct-card h2{margin:0 0 14px;font-size:20px}
+#acct-form{display:flex;flex-direction:column;gap:16px;max-width:440px}
+#acct-form label{display:flex;flex-direction:column;gap:7px;font-weight:700;color:#cfcfd6}
+#acct-form input{background:#101014;border:1px solid #34343e;border-radius:10px;color:#fff;padding:13px 15px;font-size:16px}
+#acct-form input:focus{outline:2px solid #7c5cff;border-color:transparent}
+.acct-submit{border:0;cursor:pointer;font-size:16px;text-align:center}
+.acct-submit:disabled{opacity:.55;cursor:wait}
+.acct-err{background:#3a1620;border:1px solid #7a2438;color:#ffb3c0;border-radius:10px;padding:12px 15px;margin:0}
+.acct-note{color:#9a9aa5;font-size:14px;line-height:1.55}
+.acct-head{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.acct-avatar{width:104px;height:124px;flex:none;position:relative}
+.acct-avatar i{position:absolute;display:block;border-radius:5px;box-shadow:inset 0 0 0 1px #ffffff2e}
+.acct-avatar .hd{left:27px;top:0;width:50px;height:44px}
+.acct-avatar .to{left:17px;top:48px;width:70px;height:44px}
+.acct-avatar .al{left:0;top:48px;width:15px;height:52px}
+.acct-avatar .ar{right:0;top:48px;width:15px;height:52px}
+.acct-avatar .ll{left:24px;top:96px;width:24px;height:28px}
+.acct-avatar .lr{right:24px;top:96px;width:24px;height:28px}
+.acct-who{flex:1;min-width:200px}
+.acct-who h1{margin:0;font-size:36px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.acct-email{color:#9a9aa5;margin:5px 0}
+.acct-badges{margin:4px 0;color:#cdbfff;font-weight:700}
+.plus-icon{display:inline-flex;align-items:center;gap:1px;vertical-align:middle}
+.plus-icon img{width:26px;height:26px}
+.plus-icon b{color:#ffd23f;font-size:22px;line-height:1}
+.acct-actions{display:flex;gap:10px;flex-wrap:wrap}
+.acct-actions .bigbtn{border:0;cursor:pointer}
+.acct-ghost{background:#242428;color:#fff;border:1px solid #34343e;font-weight:800;padding:11px 20px;border-radius:8px;cursor:pointer}
+.acct-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.acct-grid .acct-card{margin:0}
+.acct-big{font-size:40px;font-weight:900;margin:4px 0}
+.acct-plus-on{color:#a6e3a1;font-weight:800;font-size:19px}
+.acct-plus-off{color:#cfcfd6;font-weight:700;font-size:17px}
+.acct-row{display:flex;justify-content:space-between;gap:16px;padding:11px 2px;border-top:1px solid #2a2a30;align-items:center}
+.acct-row:first-child{border-top:0}
+.acct-row small{display:block;color:#9a9aa5;margin-top:2px}
+.acct-price{font-weight:900;white-space:nowrap}
+.acct-owned{background:#2e7d32;border-radius:5px;padding:2px 8px;font-size:12px;font-weight:800}
+.acct-empty{color:#9a9aa5}
+@media(max-width:640px){.acct-who h1{font-size:28px}.topbar{gap:14px;padding:0 16px}.mainnav{gap:14px}}
