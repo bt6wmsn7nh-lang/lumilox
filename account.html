@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumiblox — Account</title>
+<meta name="description" content="Your Lumiblox account: profile, Coins, Lumiblox Plus, transactions and library. Same account as Blox and Lumilox.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/account.css">
+</head><body>
+<header class="topbar">
+ <a class="brand" href="index.html#store"><img src="assets/logo.svg" alt="Lumiblox logo"><span>LUMIBLOX</span></a>
+ <nav class="mainnav">
+  <a href="index.html#store">Store</a>
+  <a href="index.html#library">Library</a>
+  <a href="account.html" class="on">Account</a>
+  <a href="index.html#lumicode">Lumicode</a>
+  <a href="index.html#support">Support</a>
+ </nav>
+ <div class="topright"><a class="dlbtn" href="index.html#download">Download</a></div>
+</header>
+
+<main>
+<section id="acct-signin" class="acct-wrap">
+ <h1 class="pagetitle">Account</h1>
+ <p class="sub">Sign in with your Blox account — the same login as Blox, Lumilox and the Lumiblox launcher. Your Coins, Plus, transactions and owned games live here.</p>
+ <form id="acct-form" class="acct-card" autocomplete="on">
+  <label>Email<input id="acct-email" type="email" autocomplete="username" required placeholder="you@example.com"></label>
+  <label>Password<input id="acct-pass" type="password" autocomplete="current-password" required placeholder="Your Blox password"></label>
+  <button class="bigbtn acct-submit" id="acct-submit" type="submit">Sign in</button>
+  <p class="acct-err" id="acct-err" role="alert" hidden></p>
+  <p class="acct-note">Your password goes straight to the sign-in service and is never stored or shown on this page. New here? Create your account in <a href="https://bt6wmsn7nh-lang.github.io/blox/">Blox</a> or the launcher, then sign in.</p>
+ </form>
+</section>
+
+<section id="acct-main" class="acct-wrap" hidden>
+ <div class="acct-head acct-card">
+  <div class="acct-avatar" id="acct-avatar" aria-hidden="true"></div>
+  <div class="acct-who">
+   <h1 id="acct-name">Account</h1>
+   <p class="acct-email" id="acct-email-show"></p>
+   <p class="acct-badges" id="acct-badges"></p>
+  </div>
+  <div class="acct-actions">
+   <button class="bigbtn" id="acct-refresh" type="button">Refresh</button>
+   <button class="acct-ghost" id="acct-signout" type="button">Sign out</button>
+  </div>
+ </div>
+ <p class="acct-err" id="acct-err2" role="alert" hidden></p>
+
+ <div class="acct-grid">
+  <div class="acct-card"><h2>Coins</h2><p class="acct-big" id="acct-coins">—</p>
+   <p class="acct-note">Earn Coins by playing (+5 per coin, +10 per win). Coins are never bought with real money.</p></div>
+  <div class="acct-card"><h2>Lumiblox Plus</h2><div id="acct-plus"></div>
+   <p class="acct-note">Manage Plus in the launcher: gear menu → Lumiblox Plus.</p></div>
+  <div class="acct-card"><h2>Friends</h2><p class="acct-big" id="acct-friends">—</p>
+   <p class="acct-note">Friends sync across Blox, Lumilox and Lumiblox.</p></div>
+ </div>
+
+ <div class="acct-card"><h2>Library — owned launcher games</h2><div id="acct-library"></div>
+  <p class="acct-note">Owned games stay yours even if you undownload them. Free games download inside the launcher.</p></div>
+
+ <div class="acct-card"><h2>Transactions</h2><div id="acct-tx"></div></div>
+
+ <p class="sub">Play on the web: <a href="https://bt6wmsn7nh-lang.github.io/blox/">Blox</a> ·
+ <a href="https://bt6wmsn7nh-lang.github.io/lumilox/">Lumilox</a> · <a href="index.html#download">Download Lumiblox</a></p>
+</section>
+</main>
+
+<footer>
+ <img src="assets/logo.svg" alt=""><p>Lumiblox — Blox + Lumilox, one launcher.</p>
+ <nav><a href="index.html#store">Store</a><a href="account.html">Account</a><a href="index.html#download">Download</a><a href="index.html#support">Support</a>
+ <a href="https://bt6wmsn7nh-lang.github.io/blox/">Blox</a><a href="https://bt6wmsn7nh-lang.github.io/lumilox/">Lumilox</a></nav>
+ <small>© Jeffery. Original games and art.</small>
+</footer>
+<script src="js/account.js"></script>
+</body></html>

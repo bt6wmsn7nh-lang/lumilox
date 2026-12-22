@@ -1,67 +1,86 @@
-<!doctype html>
-<html lang="en" data-theme="midnight">
-<head>
-<meta name="copyright" content="(c) 2026 Jeffery. All rights reserved.">
-<meta name="lumilox-build" content="V3.17-b1a90725dcc639c0">
-<!-- Lumilox V3.17 (c) 2026 Jeffery. All rights reserved. Do not copy. Build V3.17-b1a90725dcc639c0 -->
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
-<title>Lumilox</title>
-<link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin><link rel="dns-prefetch" href="https://firestore.googleapis.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/lumilox.css">
-<link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="preconnect" href="https://firestore.googleapis.com" crossorigin><link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin><link rel="preconnect" href="https://securetoken.googleapis.com" crossorigin><link rel="dns-prefetch" href="https://www.gstatic.com"></head>
-<body>
-<div id="app"><aside id="side"></aside><main id="main"></main></div><div id="toast" role="status"></div>
-<script src="js/three.js"></script>
-<script src="js/lumilox-core.js"></script>
-<script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script><script src="js/account.js"></script>
-<link rel="stylesheet" href="css/mobile-v15.css"><script src="js/mobile-nav.js"></script>
-<script src="js/features-v16.js"></script>
-<script src="js/polish-v17.js"></script>
-<script src="js/settings-v18.js"></script>
-<script src="js/avatar-creator.js"></script>
-<script src="js/game-menu.js"></script>
-<script src="js/games-v20.js"></script>
-<script src="js/catalog-data.js"></script>
-<link rel="stylesheet" href="css/responsive-v22.css">
-<script src="js/responsive.js"></script>
-<link rel="stylesheet" href="css/v23.css">
-<script src="js/hud-studio-v23.js"></script>
-<link rel="stylesheet" href="css/v26.css">
-<script src="js/engine-v26.js"></script>
-<link rel="stylesheet" href="css/v27.css">
-<script src="js/look-v27.js"></script>
-<link rel="stylesheet" href="css/v28.css">
-<script src="js/no-tasks.js"></script>
-<link rel="stylesheet" href="css/v29.css">
-<script src="js/hidden-engine-payload.js"></script>
-<script src="js/hidden-engine.js"></script>
-<link rel="stylesheet" href="css/v30.css">
-<script src="games/fortnite.js"></script>
-<script src="js/menu-v30.js"></script>
-<link rel="stylesheet" href="css/v31.css">
-<script src="js/chat-hide.js"></script>
-<link rel="stylesheet" href="css/v32.css">
-<script src="js/avatar-items-v32.js"></script>
-<link rel="stylesheet" href="css/v33.css">
-<script src="js/no-spotlight.js"></script>
-<link rel="stylesheet" href="css/v35.css">
-<script src="js/polish-v35.js"></script>
-<link rel="stylesheet" href="css/v36.css">
-<script src="js/christmas.js"></script>
-<link rel="stylesheet" href="css/v37.css">
-<script src="js/avatar-v37.js"></script>
-<link rel="stylesheet" href="css/v38.css">
-<link rel="stylesheet" href="css/v313.css">
-<script src="games/deadbound-turbo-crossplay.js"></script>
-<script src="js/groups-friends-v313.js"></script>
-<link rel="stylesheet" href="css/v314.css">
-<script src="js/organize-v314.js"></script>
-<link rel="stylesheet" href="css/v317.css">
-<script src="js/plus-badge-v317.js"></script>
-<script src="js/protect.js"></script>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumiblox — Store</title>
+<meta name="description" content="Lumiblox launcher store. Download free games, Blox, Lumilox and Lumicode.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body>
+<header class="topbar">
+ <a class="brand" href="#store"><img src="assets/logo.svg" alt="Lumiblox logo"><span>LUMIBLOX</span></a>
+ <nav class="mainnav">
+  <a href="#store" data-nav="store" class="on">Store</a>
+  <a href="#library" data-nav="library">Library</a>
+  <a href="account.html">Account</a>
+  <a href="#lumicode" data-nav="lumicode">Lumicode</a>
+  <a href="#support" data-nav="support">Support</a>
+ </nav>
+ <div class="topright">
+  <input id="search" type="search" placeholder="Search store" aria-label="Search store">
+  <a class="dlbtn" href="#download">Download</a>
+ </div>
+</header>
+
+<main>
+<section id="view-store">
+ <div class="hero" id="hero"></div>
+ <div class="herodots" id="herodots"></div>
+ <div class="cats" id="cats"></div>
+ <h2 class="rowtitle">Featured</h2>
+ <div class="grid" id="featured"></div>
+ <h2 class="rowtitle" id="alltitle">All games</h2>
+ <div class="grid" id="grid"></div>
+ <p class="empty" id="empty" hidden>No games match that search.</p>
+</section>
+
+<section id="view-detail" hidden></section>
+
+<section id="view-library" hidden>
+ <h1 class="pagetitle">Library</h1>
+ <p class="sub">Games live in the Lumiblox launcher. Download each game in the launcher to play it — your Blox account, Coins, avatar and friends carry over.</p>
+ <div class="grid" id="libgrid"></div>
+</section>
+
+<section id="view-lumicode" hidden>
+ <div class="app-hero">
+  <div><p class="kicker">APP · FREE</p><h1>Lumicode</h1>
+  <p class="sub">A code editor inside Lumiblox: file explorer, tabs, syntax highlighting for 15+ languages, find &amp; replace, minimap, integrated terminal, HTML/JS preview, themes and settings. Download it from Apps and editors in the launcher.</p>
+  <a class="bigbtn" href="#download">Get Lumiblox</a></div>
+  <div class="codewin" aria-hidden="true"><div class="codebar"><i></i><i></i><i></i><span>game.js — Lumicode</span></div>
+  <pre><span class="ln">1</span> <b>function</b> <em>win</em>(player) {
+<span class="ln">2</span>   player.coins += <u>10</u>;
+<span class="ln">3</span>   <b>return</b> <s>"Victory!"</s>;
+<span class="ln">4</span> }</pre></div>
+ </div>
+</section>
+
+<section id="view-download" hidden>
+ <h1 class="pagetitle">Download Lumiblox</h1>
+ <p class="sub">Free for Windows. The launcher updates itself — updates pop up so you choose when to install. Download each game inside the launcher to play.</p>
+ <a class="bigbtn" id="dlmain" href="#">Download for Windows</a>
+ <div class="steps">
+  <div><b>1</b><h3>Download</h3><p>Grab the Lumiblox zip.</p></div>
+  <div><b>2</b><h3>Open</h3><p>Unzip and open Lumiblox. Sign in with your Blox account.</p></div>
+  <div><b>3</b><h3>Play</h3><p>Pick a game, download it, hit Play.</p></div>
+ </div>
+ <p class="sub">No download needed for the web versions: <a href="https://bt6wmsn7nh-lang.github.io/blox/">Play Blox</a> · <a href="https://bt6wmsn7nh-lang.github.io/lumilox/">Play Lumilox</a></p>
+</section>
+
+<section id="view-support" hidden>
+ <h1 class="pagetitle">Support</h1>
+ <details><summary>Is Lumiblox free?</summary><p>Yes. Every game and app is free. Coins are earned by playing, never bought.</p></details>
+ <details><summary>Why do I download each game?</summary><p>Like other launchers, each game installs separately so updates stay small and you only keep games you play. Uninstall any game to free space.</p></details>
+ <details><summary>Does my Blox account work?</summary><p>Yes — same login, Coins, avatar, wearing and friends across Blox, Lumilox and Lumiblox. Friends show online with what they are playing, and cross-play works between Blox and Lumilox.</p></details>
+ <details><summary>How do updates work?</summary><p>When an update is ready it pops up in the launcher. Choose Update Now, Remind me, or Later.</p></details>
+ <details><summary>What is Lumicode?</summary><p>A VS Code-style editor app in the launcher's Apps and editors section, for making your own games and code.</p></details>
+</section>
+</main>
+
+<footer>
+ <img src="assets/logo.svg" alt=""><p>Lumiblox — Blox + Lumilox, one launcher. Everything free.</p>
+ <nav><a href="#store">Store</a><a href="account.html">Account</a><a href="#download">Download</a><a href="#lumicode">Lumicode</a><a href="#support">Support</a>
+ <a href="https://bt6wmsn7nh-lang.github.io/blox/">Blox</a><a href="https://bt6wmsn7nh-lang.github.io/lumilox/">Lumilox</a></nav>
+ <small>© Jeffery. Original games and art.</small>
+</footer>
+<script src="js/games.js"></script><script src="js/app.js"></script>
+</body></html>
